@@ -1,41 +1,71 @@
 export const projectsData = [
     {
         id: 1,
-        name: 'AI Powered Financial App',
-        description: "Me and my team built an AI-powered financial mobile application. I have developed API using Express, Typescript, OpenAI, AWS, and MongoDB. Used OTP via AWS SES, Google, and Facebook for the authentication system. Built AI assistants using OpenAI's latest model and trained using our dataset. Voice messages are converted to text using AWS Transcribe. The app fetches data from Google Sheets and generates a PDF term sheet, sent via AWS SES.",
-        tools: ['Express', 'MongoDB', 'OpenAI API', 'AWS SES', 'AWS S3', 'Node Mailer', 'Joi', 'Puppeteer', 'EC2', 'PM2', 'Nginx'],
+        name: 'Task API – FastAPI Microservice',
+        description: "I architected and implemented a secure, RESTful microservice with 99.9% uptime, focusing on scalable product design and robust data handling. I developed and tested 15+ API endpoints, automated with Pytest and documented via Swagger, increasing engineering velocity by 40%. The service achieved sub-100ms latency for all CRUD operations, monitored via Prometheus, enabling data-driven optimizations. I designed plug-and-play test frameworks for code coverage (>90%) and rapid regression detection.",
+        tools: ['Python', 'FastAPI', 'SQLite', 'JWT', 'REST API', 'Pytest', 'Swagger', 'Prometheus'],
         role: 'Backend Developer',
         code: '',
         demo: '',
+        image: '/path-to-project-image.jpg',
     },
     {
         id: 2,
-        name: 'Travel Agency App',
-        description: 'I have designed and developed a full-stack web app for 2Expedition, a travel agency in Armenia. I created the UI using NextJS, Typescript, MUI, TailwindCSS, Google Maps, Sun-Editor, and React Slick. The app supports multiple languages and currencies. I developed the API using NestJS, Typescript, MySQL, TypeORM, AWS, and Nodemailer. I deployed the front-end app to AWS Amplify and the back-end app to AWS EC2.',
-        tools: ['NextJS', 'Tailwind CSS', "Google Maps", "NestJS", "TypeScript", "MySQL", "AWS S3", "Sun-Editor", "Gmail Passkey"],
+        name: 'BlabAI – Prompt Response Generator',
+        description: 'I built a secure, scalable AI chat platform with OAuth2/Google Sign-In, maintaining a 99% login success rate and zero major breaches. I leveraged OpenRouter API to automate LLM-powered responses with mean response time of <70ms and enabled full traceability through integrated logging and monitoring. The platform evolved user experience, increasing session time by 60% and satisfaction through actionable user feedback and real-time error telemetry.',
+        tools: ['Python', 'Streamlit', 'Firebase Auth', 'OpenRouter API', 'OAuth2', 'Google Sign-In'],
         role: 'Full Stack Developer',
         code: '',
         demo: '',
+        image: '/path-to-project-image.jpg',
     },
     {
         id: 3,
-        name: 'AI Powered Real Estate',
-        description: 'My team built an AI-based real estate app using Replicate API and OpenAI. We used Express, Typescript, OpenAI, Replicate, Stripe, and Mongoose to develop the API. We utilized NextJS, Formik, TailwindCSS, and other npm libraries for the UI. We have trained multiple AI assistants using the latest GPT model and integrated Replicate API for image processing. We added role-based auth, subscription plans, Cron job scheduling, and payment integration with Stripe.',
-        tools: ['React', 'Bootstrap', 'SCSS', 'Stripe', 'Express', 'TypeScript', 'MongoDB', 'Azure Blob', 'OpenAI API', 'Replicate AI', 'Cronjob', 'JWT'],
+        name: 'Shortest Path Navigation Web App',
+        description: 'I engineered a full-stack geospatial routing application that processes 10,000+ daily requests with CI/CD deployment and zero downtime releases. I decreased page load time by 35% using code splitting and monitoring resource usage in production. The application implements a complete test automation pipeline including unit, integration, and functional testing, maintaining a 98% success rate in production deployments. I managed the full lifecycle from requirements and architecture to implementation, telemetry, and production support.',
+        tools: ['JavaScript', 'React.js', 'Node.js', 'Leaflet.js', 'RESTful APIs', 'CI/CD'],
         code: '',
         role: 'Full Stack Developer',
         demo: '',
+        image: '/path-to-project-image.jpg',
     },
     {
         id: 4,
-        name: 'Newsroom Management',
-        description: "My team and I developed a newspaper management dashboard application called Newsroom Management. As a front-end developer, I worked on creating the dashboard using NextJS, Material UI, Redux, Calendar, and other necessary npm libraries. We used React Redux to manage the application's state and React-hook-form and Sun Editor to handle forms.",
-        tools: ['NextJS', 'Material UI', 'Redux', 'Sun Editor', "Calendar"],
+        name: 'Inventory Management System',
+        description: "As part of my internship at National Innovation Foundation (NIF), I developed and maintained an Inventory Management System that automates item tracking, reducing manual errors by 40% and reporting time by 60%. I designed modules for product management, order processing, supplier management, and migrated data from legacy Excel systems. I implemented secure authentication and authorization workflows, ensuring reliability and safeguarding operations for 100+ active users. I also designed and integrated real-time dashboards for monitoring KPIs such as stock levels, approvals, and growth trends, improving decision-making efficiency.",
+        tools: ['React.js', 'Node.js', 'Express.js', 'MS SQL Server', 'JWT', 'Excel', 'RESTful APIs'],
+        role: 'Full Stack Developer',
         code: '',
         demo: '',
-        role: 'Full Stack Developer',
+        image: '/path-to-project-image.jpg',
+    },
+    {
+        id: 5,
+        name: "Farmer's Decision-Making System",
+        description: "I engineered a Farmer's Decision-Making System using multi-criteria decision modeling with real-time data feeds from agricultural machines, soil, climate, and management datasets. The system improved data processing efficiency by 35%, enabling 50+ farmers to make evidence-based decisions. I facilitated participatory workshops with farmers and agronomists, co-designing decision-support interfaces that boosted adoption of best practices by 30%. I applied machine learning models for knowledge extraction and soil function assessment, supporting predictive analytics for crop productivity and resource optimization.",
+        tools: ['Python', 'Machine Learning', 'Data Analytics', 'Real-time Processing', 'API Integration'],
+        code: '',
+        role: 'Software Engineer',
+        demo: '',
+        image: '/path-to-project-image.jpg',
+    },
+    {
+        id: 6,
+        name: 'Autonomous Navigation & Robotics System',
+        description: "During my internship at ARTPARK - AI & Robotics Technology Park (IIsc), I applied distributed computing and autonomous navigation algorithms, optimizing routing and real-time telemetry for 3+ robotics prototypes. I enhanced object detection through advanced debugging, test automation, and metrics-driven monitoring, achieving 30% higher precision and 45% fewer anomalies. I integrated SLAM, LIDAR, and API-driven mapping, building dashboards to track performance indicators and ensure secure data transfer. I collaborated in daily Agile (SCRUM) routines and owned sprints from planning to deployment, increasing system reliability by 25%.",
+        tools: ['Python', 'ROS', 'SLAM', 'LIDAR', 'Computer Vision', 'API Development', 'Prometheus'],
+        role: 'Robotics Software Engineer',
+        code: '',
+        demo: '',
+        image: '/path-to-project-image.jpg',
     }
 ];
+
+
+// Do not forget to use '/' at the beginning of the image path
+// For demo URLs, use your deployed project links
+// For code URLs, use your GitHub repository links
+
 
 
 // Do not remove any property.
